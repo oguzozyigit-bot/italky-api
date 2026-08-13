@@ -18,6 +18,7 @@ from app.routers.italkyai_chat import router as italkyai_chat_router
 from app.routers.italkyai_voice import router as italkyai_voice_router
 from app.routers.push_token import router as push_token_router
 from app.routers.whatsapp_bridge import router as whatsapp_bridge_router
+from app.routers.shorts import router as shorts_router
 # ROUTER IMPORTS
 from app.routers.ui_translate import router as ui_translate_router
 from app.routers.wallet import router as wallet_router
@@ -153,6 +154,7 @@ app.include_router(chat_ai_router, prefix="/api")
 app.include_router(ui_translate_router, prefix="/api")
 app.include_router(meeting_router)
 app.include_router(push_token_router)
+app.include_router(shorts_router)
 
 app.include_router(italkyai_chat_router)
 app.include_router(italkyai_voice_router)
