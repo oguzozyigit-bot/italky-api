@@ -29,6 +29,7 @@ from app.routers.meeting import router as meeting_router
 from app.routers.activation_links import activation_router
 from app.routers.trendyol import mp_router as marketplace_router
 from app.routers.trendyol import router as trendyol_router
+from app.routers.learn import router as learn_router
 
 # CORE ROUTERS
 from app.routers.chat_ai import router as chat_ai_router
@@ -153,6 +154,7 @@ app.include_router(chat_ai_router, prefix="/api")
 app.include_router(ui_translate_router, prefix="/api")
 app.include_router(meeting_router)
 app.include_router(push_token_router)
+app.include_router(learn_router)
 
 app.include_router(italkyai_chat_router)
 app.include_router(italkyai_voice_router)
